@@ -22,7 +22,7 @@ INSTALACIÓN
 
    docker compose exec odoo_dev_arnau odoo \
      -c /etc/odoo/odoo.conf \
-     -d NOMBRE_BASE_DATOS \
+     -d postgress \
      -i pizzeria_dashboard \
      --stop-after-init
 
