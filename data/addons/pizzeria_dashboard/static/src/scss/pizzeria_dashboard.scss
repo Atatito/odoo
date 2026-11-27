@@ -1,0 +1,51 @@
+.o_pizzeria_dashboard {
+    max-width: 1500px;
+
+    .o_pizzeria_card {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.65rem;
+        min-height: 230px;
+        padding: 1.4rem;
+        border: 1px solid var(--border-color, #dee2e6);
+        border-radius: 14px;
+        background: var(--o-view-background-color, #fff);
+        color: inherit;
+        text-align: left;
+        transition: border-color 120ms ease, box-shadow 120ms ease, transform 120ms ease;
+
+        &:hover, &:focus-visible {
+            border-color: var(--o-brand-primary, #714b67);
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+            transform: translateY(-2px);
+            outline: none;
+        }
+    }
+
+    .o_pizzeria_icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        font-size: 1.35rem;
+    }
+
+    .o_pizzeria_card_title {
+        font-size: 1.15rem;
+        font-weight: 600;
+    }
+
+    .o_pizzeria_card_text {
+        color: var(--o-muted-color, #6c757d);
+        line-height: 1.5;
+    }
+
+    .o_pizzeria_card_link {
+        margin-top: auto;
+        color: var(--o-brand-primary, #714b67);
+        font-weight: 600;
+    }
+}

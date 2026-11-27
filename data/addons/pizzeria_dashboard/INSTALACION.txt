@@ -1,0 +1,62 @@
+PANEL DE GESTION DE PIZZERIA - ODOO 19 COMMUNITY
+=================================================
+
+CONTENIDO
+---------
+Este módulo añade un panel dentro del menú Punto de Venta. Reutiliza los
+productos y pedidos del TPV existente; no crea pedidos ni productos duplicados.
+
+REQUISITOS
+----------
+- Odoo 19 Community.
+- Módulo point_of_sale instalado.
+- El directorio local ./data/addons montado en /mnt/extra-addons.
+
+INSTALACIÓN
+-----------
+1. Descomprime la carpeta `pizzeria_dashboard` dentro de:
+      <raíz-del-proyecto>/data/addons/pizzeria_dashboard
+
+2. Desde la carpeta donde está docker-compose.yml, actualiza el módulo.
+   Sustituye NOMBRE_BASE_DATOS por el nombre real de tu base de datos:
+
+   docker compose exec odoo_dev_arnau odoo \
+     -c /etc/odoo/odoo.conf \
+     -d NOMBRE_BASE_DATOS \
+     -i pizzeria_dashboard \
+     --stop-after-init
+
+3. Reinicia Odoo:
+
+   docker compose restart odoo_dev_arnau
+
+4. Entra en Odoo y abre Punto de Venta. Deberían aparecer estos menús:
+   - Panel de pizzería
+   - Pedidos
+   - Análisis de ingredientes
+
+Si no sabes el nombre de la base de datos, puedes listar las bases de datos
+PostgreSQL con:
+
+   docker compose exec postgres_dev_arnau psql -U odoo -l
+
+USO
+---
+- Panel de pizzería: accesos directos a las tres áreas.
+- Registrar una venta: abre el panel de cajas del TPV existente; desde allí
+  se continúa usando el flujo normal de apertura de caja/registro de pedido.
+- Pedidos: consulta pedidos validados del TPV.
+- Análisis de ingredientes: abre un gráfico de barras, una tabla dinámica y
+  una lista de líneas. El gráfico y la tabla agrupan por producto y semana;
+  el buscador también permite agrupar por día u operación.
+
+NOTAS IMPORTANTES
+-----------------
+- La fecha analítica se obtiene de la fecha del pedido POS (order_id.date_order).
+- Se incluyen pedidos en estado paid, done e invoiced. Los pedidos en borrador
+  y cancelados quedan excluidos.
+- Las devoluciones/anulaciones registradas como líneas negativas pueden
+  reducir el total, según cómo se registren en el TPV.
+- La instalación no modifica el código original de Odoo.
+- Haz una copia de seguridad de la base de datos antes de instalar o actualizar
+  cualquier módulo.

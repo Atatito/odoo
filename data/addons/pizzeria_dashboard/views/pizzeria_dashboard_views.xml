@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Líneas de pedido: lista detallada -->
+    <record id="view_pizzeria_pos_order_line_list" model="ir.ui.view">
+        <field name="name">pizzeria.pos.order.line.list</field>
+        <field name="model">pos.order.line</field>
+        <field name="arch" type="xml">
+            <list string="Ingredientes vendidos" create="false" edit="false" delete="false">
+                <field name="pizzeria_order_date" string="Fecha"/>
+                <field name="order_id" string="Operación"/>
+                <field name="product_id" string="Ingrediente / producto"/>
+                <field name="qty" string="Cantidad" sum="Total de unidades"/>
+                <field name="product_uom_id" string="Unidad" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Gráfico: una serie por producto y agrupación temporal semanal -->
+    <record id="view_pizzeria_pos_order_line_graph" model="ir.ui.view">
+        <field name="name">pizzeria.pos.order.line.graph</field>
+        <field name="model">pos.order.line</field>
+        <field name="arch" type="xml">
+            <graph string="Ingredientes vendidos por semana" type="bar" stacked="0">
+                <field name="product_id" type="row"/>
+                <field name="pizzeria_order_date" type="col" interval="week" string="Semana"/>
+                <field name="qty" type="measure" string="Unidades vendidas"/>
+            </graph>
+        </field>
+    </record>
+
+    <!-- Tabla dinámica: producto en filas y semanas en columnas -->
+    <record id="view_pizzeria_pos_order_line_pivot" model="ir.ui.view">
+        <field name="name">pizzeria.pos.order.line.pivot</field>
+        <field name="model">pos.order.line</field>
+        <field name="arch" type="xml">
+            <pivot string="Comparación semanal de ingredientes" display_quantity="1">
+                <field name="product_id" type="row"/>
+                <field name="pizzeria_order_date" type="col" interval="week" string="Semana"/>
+                <field name="qty" type="measure" string="Unidades vendidas"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="view_pizzeria_pos_order_line_search" model="ir.ui.view">
+        <field name="name">pizzeria.pos.order.line.search</field>
+        <field name="model">pos.order.line</field>
+        <field name="arch" type="xml">
+            <search string="Buscar ingredientes vendidos">
+                <field name="product_id" string="Producto"/>
+                <field name="order_id" string="Operación"/>
+                <field name="pizzeria_order_date" string="Fecha"/>
+                <filter name="completed_orders" string="Pedidos validados"
+                        domain="[('order_id.state', 'in', ('paid', 'done', 'invoiced'))]"/>
+                <group expand="0" string="Agrupar por">
+                    <filter name="group_product" string="Producto" context="{'group_by': 'product_id'}"/>
+                    <filter name="group_week" string="Semana" context="{'group_by': 'pizzeria_order_date:week'}"/>
+                    <filter name="group_day" string="Día" context="{'group_by': 'pizzeria_order_date:day'}"/>
+                    <filter name="group_order" string="Operación" context="{'group_by': 'order_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_pizzeria_ingredient_analysis" model="ir.actions.act_window">
+        <field name="name">Análisis de ingredientes</field>
+        <field name="res_model">pos.order.line</field>
+        <field name="view_mode">graph,pivot,list</field>
+        <field name="search_view_id" ref="view_pizzeria_pos_order_line_search"/>
+        <field name="domain">[('order_id.state', 'in', ('paid', 'done', 'invoiced'))]</field>
+        <field name="context">{'search_default_completed_orders': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Todavía no hay líneas de pedidos validados.</p>
+            <p>Cuando registres operaciones en el Punto de Venta, aquí podrás analizar las unidades vendidas por producto y comparar semanas.</p>
+        </field>
+    </record>
+    <record id="action_pizzeria_ingredient_analysis_graph" model="ir.actions.act_window.view">
+        <field name="sequence" eval="1"/>
+        <field name="view_mode">graph</field>
+        <field name="view_id" ref="view_pizzeria_pos_order_line_graph"/>
+        <field name="act_window_id" ref="action_pizzeria_ingredient_analysis"/>
+    </record>
+    <record id="action_pizzeria_ingredient_analysis_pivot" model="ir.actions.act_window.view">
+        <field name="sequence" eval="2"/>
+        <field name="view_mode">pivot</field>
+        <field name="view_id" ref="view_pizzeria_pos_order_line_pivot"/>
+        <field name="act_window_id" ref="action_pizzeria_ingredient_analysis"/>
+    </record>
+    <record id="action_pizzeria_ingredient_analysis_list" model="ir.actions.act_window.view">
+        <field name="sequence" eval="3"/>
+        <field name="view_mode">list</field>
+        <field name="view_id" ref="view_pizzeria_pos_order_line_list"/>
+        <field name="act_window_id" ref="action_pizzeria_ingredient_analysis"/>
+    </record>
+
+    <record id="action_pizzeria_pos_orders" model="ir.actions.act_window">
+        <field name="name">Pedidos del Punto de Venta</field>
+        <field name="res_model">pos.order</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('state', 'in', ('paid', 'done', 'invoiced'))]</field>
+        <field name="context">{'create': False}</field>
+    </record>
+
+    <record id="action_pizzeria_pos_config" model="ir.actions.act_window">
+        <field name="name">Abrir caja del Punto de Venta</field>
+        <field name="res_model">pos.config</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="target">current</field>
+    </record>
+
+    <record id="action_pizzeria_dashboard" model="ir.actions.client">
+        <field name="name">Panel de pizzería</field>
+        <field name="tag">pizzeria_dashboard.main</field>
+    </record>
+
+    <menuitem id="menu_pizzeria_dashboard" name="Panel de pizzería"
+              parent="point_of_sale.menu_point_root"
+              action="action_pizzeria_dashboard" sequence="1"
+              groups="point_of_sale.group_pos_user,point_of_sale.group_pos_manager"/>
+    <menuitem id="menu_pizzeria_orders" name="Pedidos"
+              parent="point_of_sale.menu_point_root"
+              action="action_pizzeria_pos_orders" sequence="2"
+              groups="point_of_sale.group_pos_user,point_of_sale.group_pos_manager"/>
+    <menuitem id="menu_pizzeria_ingredient_analysis" name="Análisis de ingredientes"
+              parent="point_of_sale.menu_point_root"
+              action="action_pizzeria_ingredient_analysis" sequence="3"
+              groups="point_of_sale.group_pos_user,point_of_sale.group_pos_manager"/>
+</odoo>

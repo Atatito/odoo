@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="pizzeria_dashboard.Main">
+        <div class="o_pizzeria_dashboard container-fluid py-4">
+            <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-3">
+                <div>
+                    <h1 class="mb-1">Gestión de pizzería</h1>
+                    <p class="text-muted mb-0">Registra operaciones y consulta las cantidades de ingredientes vendidos.</p>
+                </div>
+                <span class="badge rounded-pill text-bg-success">Punto de Venta</span>
+            </div>
+
+            <div class="row g-3">
+                <div class="col-12 col-md-6 col-xl-4">
+                    <button type="button" class="o_pizzeria_card w-100 h-100 text-start" t-on-click="openPointOfSale">
+                        <span class="o_pizzeria_icon bg-success-subtle text-success"><i class="fa fa-shopping-basket"/></span>
+                        <span class="o_pizzeria_card_title">Registrar una venta</span>
+                        <span class="o_pizzeria_card_text">Abrir el panel de cajas y continuar con el Punto de Venta habitual.</span>
+                        <span class="o_pizzeria_card_link">Abrir caja <i class="fa fa-arrow-right ms-1"/></span>
+                    </button>
+                </div>
+                <div class="col-12 col-md-6 col-xl-4">
+                    <button type="button" class="o_pizzeria_card w-100 h-100 text-start" t-on-click="openOrders">
+                        <span class="o_pizzeria_icon bg-primary-subtle text-primary"><i class="fa fa-receipt"/></span>
+                        <span class="o_pizzeria_card_title">Consultar pedidos</span>
+                        <span class="o_pizzeria_card_text">Revisar operaciones validadas y sus datos.</span>
+                        <span class="o_pizzeria_card_link">Ver pedidos <i class="fa fa-arrow-right ms-1"/></span>
+                    </button>
+                </div>
+                <div class="col-12 col-md-6 col-xl-4">
+                    <button type="button" class="o_pizzeria_card w-100 h-100 text-start" t-on-click="openAnalysis">
+                        <span class="o_pizzeria_icon bg-info-subtle text-info"><i class="fa fa-bar-chart"/></span>
+                        <span class="o_pizzeria_card_title">Análisis de ingredientes</span>
+                        <span class="o_pizzeria_card_text">Ver gráficos por producto y comparar cantidades por semana.</span>
+                        <span class="o_pizzeria_card_link">Ver estadísticas <i class="fa fa-arrow-right ms-1"/></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="alert alert-info mt-4 mb-0" role="note">
+                <i class="fa fa-info-circle me-2"/>
+                Este panel utiliza los productos y las operaciones ya guardadas en el Punto de Venta. No crea un catálogo ni pedidos duplicados.
+            </div>
+        </div>
+    </t>
+</templates>
