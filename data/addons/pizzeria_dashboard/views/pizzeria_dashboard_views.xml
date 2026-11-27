@@ -51,7 +51,7 @@
                 <field name="pizzeria_order_date" string="Fecha"/>
                 <filter name="completed_orders" string="Pedidos validados"
                         domain="[('order_id.state', 'in', ('paid', 'done', 'invoiced'))]"/>
-                <group expand="0" string="Agrupar por">
+                <group>
                     <filter name="group_product" string="Producto" context="{'group_by': 'product_id'}"/>
                     <filter name="group_week" string="Semana" context="{'group_by': 'pizzeria_order_date:week'}"/>
                     <filter name="group_day" string="Día" context="{'group_by': 'pizzeria_order_date:day'}"/>

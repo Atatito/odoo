@@ -1,0 +1,281 @@
+Running as user 'root' is a security risk.
+2026-11-27 09:25:31,929 121 DEBUG ? odoo.netsvc: logger level set: "odoo.http.rpc.request:INFO" 
+2026-11-27 09:25:31,929 121 DEBUG ? odoo.netsvc: logger level set: "odoo.http.rpc.response:INFO" 
+2026-11-27 09:25:31,929 121 DEBUG ? odoo.netsvc: logger level set: ":INFO" 
+2026-11-27 09:25:31,929 121 DEBUG ? odoo.netsvc: logger level set: "odoo:DEBUG" 
+2026-11-27 09:25:31,929 121 DEBUG ? odoo.netsvc: logger level set: "odoo.sql_db:INFO" 
+2026-11-27 09:25:31,929 121 DEBUG ? odoo.netsvc: logger level set: ":INFO" 
+2026-11-27 09:25:31,929 121 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2026-11-27 09:25:31,929 121 INFO ? odoo: Odoo version 19.0-20261112 
+2026-11-27 09:25:31,930 121 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2026-11-27 09:25:31,930 121 INFO ? odoo: addons paths: _NamespacePath(['/usr/lib/python3/dist-packages/odoo/addons', '/var/lib/odoo/addons/19.0', '/mnt/extra-addons', '/usr/lib/python3/dist-packages/addons']) 
+2026-11-27 09:25:31,930 121 INFO ? odoo: database: odoo@postgres_dev_arnau:5432 
+2026-11-27 09:25:32,398 121 DEBUG ? odoo.service.server: Setting signal handlers 
+2026-11-27 09:25:32,413 121 DEBUG odoo odoo.registry: Multiprocess load registry signaling: [Registry: 5] [Cache default: 17] [Cache assets: 1] [Cache stable: 6] [Cache templates: 1] [Cache routing: 1] [Cache groups: 3] 
+2026-11-27 09:25:32,432 121 INFO odoo odoo.modules.loading: loading 1 modules... 
+2026-11-27 09:25:32,432 121 DEBUG odoo odoo.modules.loading: Loading module base (1/1) 
+2026-11-27 09:25:32,436 121 DEBUG odoo odoo.modules.loading: Module base loaded in 0.00s, 0 queries 
+2026-11-27 09:25:32,436 121 INFO odoo odoo.modules.loading: 1 modules loaded in 0.00s, 0 queries (+0 extra) 
+2026-11-27 09:25:32,458 121 INFO odoo odoo.modules.loading: updating modules list 
+2026-11-27 09:25:32,461 121 INFO odoo odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2026-11-27 09:25:33,327 121 DEBUG odoo odoo.registry: Invalidating stable model caches from create /usr/lib/python3/dist-packages/odoo/addons/base/models/ir_module.py:793 
+2026-11-27 09:25:33,590 121 INFO odoo odoo.addons.base.models.ir_module: ALLOW access to module.button_install on ['Panel de gestión de pizzería'] to user __system__ #1 via n/a 
+2026-11-27 09:25:33,629 121 DEBUG odoo odoo.modules.loading: Updating graph with 82 more modules 
+2026-11-27 09:25:33,629 121 INFO odoo odoo.modules.loading: loading 83 modules... 
+2026-11-27 09:25:33,629 121 DEBUG odoo odoo.modules.loading: Loading module rpc (2/83) 
+2026-11-27 09:25:33,630 121 DEBUG odoo odoo.modules.loading: Module rpc loaded in 0.00s, 0 queries 
+2026-11-27 09:25:33,630 121 DEBUG odoo odoo.modules.loading: Loading module uom (3/83) 
+2026-11-27 09:25:33,633 121 DEBUG odoo odoo.modules.loading: Module uom loaded in 0.00s, 0 queries 
+2026-11-27 09:25:33,633 121 DEBUG odoo odoo.modules.loading: Loading module web (4/83) 
+2026-11-27 09:25:33,634 121 DEBUG odoo odoo.modules.loading: Module web loaded in 0.00s, 0 queries 
+2026-11-27 09:25:33,634 121 DEBUG odoo odoo.modules.loading: Loading module api_doc (5/83) 
+2026-11-27 09:25:33,639 121 DEBUG odoo odoo.modules.loading: Module api_doc loaded in 0.00s, 0 queries 
+2026-11-27 09:25:33,639 121 DEBUG odoo odoo.modules.loading: Loading module auth_totp (6/83) 
+2026-11-27 09:25:33,658 121 DEBUG odoo odoo.modules.loading: Module auth_totp loaded in 0.02s, 0 queries 
+2026-11-27 09:25:33,658 121 DEBUG odoo odoo.modules.loading: Loading module barcodes (7/83) 
+2026-11-27 09:25:33,663 121 DEBUG odoo odoo.modules.loading: Module barcodes loaded in 0.00s, 0 queries 
+2026-11-27 09:25:33,663 121 DEBUG odoo odoo.modules.loading: Loading module base_import (8/83) 
+2026-11-27 09:25:33,669 121 DEBUG odoo odoo.modules.loading: Module base_import loaded in 0.01s, 0 queries 
+2026-11-27 09:25:33,669 121 DEBUG odoo odoo.modules.loading: Loading module base_import_module (9/83) 
+2026-11-27 09:25:33,676 121 DEBUG odoo odoo.modules.loading: Module base_import_module loaded in 0.01s, 0 queries 
+2026-11-27 09:25:33,676 121 DEBUG odoo odoo.modules.loading: Loading module base_setup (10/83) 
+2026-11-27 09:25:33,682 121 DEBUG odoo odoo.modules.loading: Module base_setup loaded in 0.01s, 0 queries 
+2026-11-27 09:25:33,682 121 DEBUG odoo odoo.modules.loading: Loading module bus (11/83) 
+2026-11-27 09:25:33,696 121 DEBUG odoo odoo.modules.loading: Module bus loaded in 0.01s, 0 queries 
+2026-11-27 09:25:33,696 121 DEBUG odoo odoo.modules.loading: Loading module google_address_autocomplete (12/83) 
+2026-11-27 09:25:33,700 121 DEBUG odoo odoo.modules.loading: Module google_address_autocomplete loaded in 0.00s, 0 queries 
+2026-11-27 09:25:33,701 121 DEBUG odoo odoo.modules.loading: Loading module http_routing (13/83) 
+2026-11-27 09:25:33,706 121 DEBUG odoo odoo.modules.loading: Module http_routing loaded in 0.00s, 0 queries 
+2026-11-27 09:25:33,706 121 DEBUG odoo odoo.modules.loading: Loading module iot_base (14/83) 
+2026-11-27 09:25:33,706 121 DEBUG odoo odoo.modules.loading: Module iot_base loaded in 0.00s, 0 queries 
+2026-11-27 09:25:33,706 121 DEBUG odoo odoo.modules.loading: Loading module onboarding (15/83) 
+2026-11-27 09:25:33,710 121 DEBUG odoo odoo.modules.loading: Module onboarding loaded in 0.00s, 0 queries 
+2026-11-27 09:25:33,710 121 DEBUG odoo odoo.modules.loading: Loading module resource (16/83) 
+2026-11-27 09:25:33,719 121 DEBUG odoo odoo.modules.loading: Module resource loaded in 0.01s, 0 queries 
+2026-11-27 09:25:33,719 121 DEBUG odoo odoo.modules.loading: Loading module utm (17/83) 
+2026-11-27 09:25:33,725 121 DEBUG odoo odoo.modules.loading: Module utm loaded in 0.01s, 0 queries 
+2026-11-27 09:25:33,725 121 DEBUG odoo odoo.modules.loading: Loading module web_tour (18/83) 
+2026-11-27 09:25:33,728 121 DEBUG odoo odoo.modules.loading: Module web_tour loaded in 0.00s, 0 queries 
+2026-11-27 09:25:33,728 121 DEBUG odoo odoo.modules.loading: Loading module auth_passkey (19/83) 
+2026-11-27 09:25:33,782 121 DEBUG odoo odoo.modules.loading: Module auth_passkey loaded in 0.05s, 0 queries 
+2026-11-27 09:25:33,782 121 DEBUG odoo odoo.modules.loading: Loading module barcodes_gs1_nomenclature (20/83) 
+2026-11-27 09:25:33,785 121 DEBUG odoo odoo.modules.loading: Module barcodes_gs1_nomenclature loaded in 0.00s, 0 queries 
+2026-11-27 09:25:33,785 121 DEBUG odoo odoo.modules.loading: Loading module certificate (21/83) 
+2026-11-27 09:25:33,790 121 DEBUG odoo odoo.modules.loading: Module certificate loaded in 0.00s, 0 queries 
+2026-11-27 09:25:33,790 121 DEBUG odoo odoo.modules.loading: Loading module html_editor (22/83) 
+2026-11-27 09:25:33,977 121 DEBUG odoo odoo.modules.loading: Module html_editor loaded in 0.19s, 0 queries 
+2026-11-27 09:25:33,977 121 DEBUG odoo odoo.modules.loading: Loading module iap (23/83) 
+2026-11-27 09:25:33,978 121 DEBUG odoo odoo.modules.loading: Module iap loaded in 0.00s, 0 queries 
+2026-11-27 09:25:33,978 121 DEBUG odoo odoo.modules.loading: Loading module mail (24/83) 
+2026-11-27 09:25:33,982 121 DEBUG odoo odoo.modules.loading: Module mail loaded in 0.00s, 0 queries 
+2026-11-27 09:25:33,982 121 DEBUG odoo odoo.modules.loading: Loading module web_unsplash (25/83) 
+2026-11-27 09:25:33,987 121 DEBUG odoo odoo.modules.loading: Module web_unsplash loaded in 0.00s, 0 queries 
+2026-11-27 09:25:33,987 121 DEBUG odoo odoo.modules.loading: Loading module analytic (26/83) 
+2026-11-27 09:25:33,994 121 DEBUG odoo odoo.modules.loading: Module analytic loaded in 0.01s, 0 queries 
+2026-11-27 09:25:33,994 121 DEBUG odoo odoo.modules.loading: Loading module auth_signup (27/83) 
+2026-11-27 09:25:34,000 121 DEBUG odoo odoo.modules.loading: Module auth_signup loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,000 121 DEBUG odoo odoo.modules.loading: Loading module auth_totp_mail (28/83) 
+2026-11-27 09:25:34,005 121 DEBUG odoo odoo.modules.loading: Module auth_totp_mail loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,005 121 DEBUG odoo odoo.modules.loading: Loading module base_install_request (29/83) 
+2026-11-27 09:25:34,009 121 DEBUG odoo odoo.modules.loading: Module base_install_request loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,009 121 DEBUG odoo odoo.modules.loading: Loading module google_gmail (30/83) 
+2026-11-27 09:25:34,018 121 DEBUG odoo odoo.modules.loading: Module google_gmail loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,018 121 DEBUG odoo odoo.modules.loading: Loading module iap_mail (31/83) 
+2026-11-27 09:25:34,020 121 DEBUG odoo odoo.modules.loading: Module iap_mail loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,020 121 DEBUG odoo odoo.modules.loading: Loading module link_tracker (32/83) 
+2026-11-27 09:25:34,026 121 DEBUG odoo odoo.modules.loading: Module link_tracker loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,026 121 DEBUG odoo odoo.modules.loading: Loading module mail_bot (33/83) 
+2026-11-27 09:25:34,032 121 DEBUG odoo odoo.modules.loading: Module mail_bot loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,032 121 DEBUG odoo odoo.modules.loading: Loading module microsoft_outlook (34/83) 
+2026-11-27 09:25:34,038 121 DEBUG odoo odoo.modules.loading: Module microsoft_outlook loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,038 121 DEBUG odoo odoo.modules.loading: Loading module phone_validation (35/83) 
+2026-11-27 09:25:34,076 121 DEBUG odoo odoo.modules.loading: Module phone_validation loaded in 0.04s, 0 queries 
+2026-11-27 09:25:34,077 121 DEBUG odoo odoo.modules.loading: Loading module privacy_lookup (36/83) 
+2026-11-27 09:25:34,082 121 DEBUG odoo odoo.modules.loading: Module privacy_lookup loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,082 121 DEBUG odoo odoo.modules.loading: Loading module product (37/83) 
+2026-11-27 09:25:34,105 121 DEBUG odoo odoo.modules.loading: Module product loaded in 0.02s, 0 queries 
+2026-11-27 09:25:34,105 121 DEBUG odoo odoo.modules.loading: Loading module resource_mail (38/83) 
+2026-11-27 09:25:34,107 121 DEBUG odoo odoo.modules.loading: Module resource_mail loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,107 121 DEBUG odoo odoo.modules.loading: Loading module sales_team (39/83) 
+2026-11-27 09:25:34,112 121 DEBUG odoo odoo.modules.loading: Module sales_team loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,112 121 DEBUG odoo odoo.modules.loading: Loading module partner_autocomplete (40/83) 
+2026-11-27 09:25:34,125 121 DEBUG odoo odoo.modules.loading: Module partner_autocomplete loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,125 121 DEBUG odoo odoo.modules.loading: Loading module portal (41/83) 
+2026-11-27 09:25:34,182 121 DEBUG odoo odoo.modules.loading: Module portal loaded in 0.06s, 0 queries 
+2026-11-27 09:25:34,182 121 DEBUG odoo odoo.modules.loading: Loading module sms (42/83) 
+2026-11-27 09:25:34,201 121 DEBUG odoo odoo.modules.loading: Module sms loaded in 0.02s, 0 queries 
+2026-11-27 09:25:34,201 121 DEBUG odoo odoo.modules.loading: Loading module snailmail (43/83) 
+2026-11-27 09:25:34,286 121 DEBUG odoo odoo.modules.loading: Module snailmail loaded in 0.08s, 0 queries 
+2026-11-27 09:25:34,286 121 DEBUG odoo odoo.modules.loading: Loading module auth_passkey_portal (44/83) 
+2026-11-27 09:25:34,286 121 DEBUG odoo odoo.modules.loading: Module auth_passkey_portal loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,286 121 DEBUG odoo odoo.modules.loading: Loading module auth_totp_portal (45/83) 
+2026-11-27 09:25:34,289 121 DEBUG odoo odoo.modules.loading: Module auth_totp_portal loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,289 121 DEBUG odoo odoo.modules.loading: Loading module digest (46/83) 
+2026-11-27 09:25:34,295 121 DEBUG odoo odoo.modules.loading: Module digest loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,295 121 DEBUG odoo odoo.modules.loading: Loading module payment (47/83) 
+2026-11-27 09:25:34,323 121 DEBUG odoo odoo.modules.loading: Module payment loaded in 0.03s, 0 queries 
+2026-11-27 09:25:34,323 121 DEBUG odoo odoo.modules.loading: Loading module spreadsheet (48/83) 
+2026-11-27 09:25:34,331 121 DEBUG odoo odoo.modules.loading: Module spreadsheet loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,332 121 DEBUG odoo odoo.modules.loading: Loading module account (49/83) 
+2026-11-27 09:25:34,422 121 DEBUG odoo odoo.modules.loading: Module account loaded in 0.09s, 0 queries 
+2026-11-27 09:25:34,423 121 DEBUG odoo odoo.modules.loading: Loading module spreadsheet_dashboard (50/83) 
+2026-11-27 09:25:34,428 121 DEBUG odoo odoo.modules.loading: Module spreadsheet_dashboard loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,428 121 DEBUG odoo odoo.modules.loading: Loading module stock (51/83) 
+2026-11-27 09:25:34,478 121 DEBUG odoo odoo.modules.loading: Module stock loaded in 0.05s, 0 queries 
+2026-11-27 09:25:34,478 121 DEBUG odoo odoo.modules.loading: Loading module account_add_gln (52/83) 
+2026-11-27 09:25:34,480 121 DEBUG odoo odoo.modules.loading: Module account_add_gln loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,481 121 DEBUG odoo odoo.modules.loading: Loading module account_edi_proxy_client (53/83) 
+2026-11-27 09:25:34,485 121 DEBUG odoo odoo.modules.loading: Module account_edi_proxy_client loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,485 121 DEBUG odoo odoo.modules.loading: Loading module account_edi_ubl_cii (54/83) 
+2026-11-27 09:25:34,514 121 DEBUG odoo odoo.modules.loading: Module account_edi_ubl_cii loaded in 0.03s, 0 queries 
+2026-11-27 09:25:34,514 121 DEBUG odoo odoo.modules.loading: Loading module account_payment (55/83) 
+2026-11-27 09:25:34,525 121 DEBUG odoo odoo.modules.loading: Module account_payment loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,525 121 DEBUG odoo odoo.modules.loading: Loading module base_iban (56/83) 
+2026-11-27 09:25:34,528 121 DEBUG odoo odoo.modules.loading: Module base_iban loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,528 121 DEBUG odoo odoo.modules.loading: Loading module base_vat (57/83) 
+2026-11-27 09:25:34,529 121 DEBUG odoo odoo.modules.loading: Module base_vat loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,529 121 DEBUG odoo odoo.modules.loading: Loading module snailmail_account (58/83) 
+2026-11-27 09:25:34,535 121 DEBUG odoo odoo.modules.loading: Module snailmail_account loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,535 121 DEBUG odoo odoo.modules.loading: Loading module spreadsheet_account (59/83) 
+2026-11-27 09:25:34,537 121 DEBUG odoo odoo.modules.loading: Module spreadsheet_account loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,538 121 DEBUG odoo odoo.modules.loading: Loading module spreadsheet_dashboard_account (60/83) 
+2026-11-27 09:25:34,538 121 DEBUG odoo odoo.modules.loading: Module spreadsheet_dashboard_account loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,538 121 DEBUG odoo odoo.modules.loading: Loading module stock_account (61/83) 
+2026-11-27 09:25:34,555 121 DEBUG odoo odoo.modules.loading: Module stock_account loaded in 0.02s, 0 queries 
+2026-11-27 09:25:34,555 121 DEBUG odoo odoo.modules.loading: Loading module stock_sms (62/83) 
+2026-11-27 09:25:34,560 121 DEBUG odoo odoo.modules.loading: Module stock_sms loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,560 121 DEBUG odoo odoo.modules.loading: Loading module account_peppol (63/83) 
+2026-11-27 09:25:34,580 121 DEBUG odoo odoo.modules.loading: Module account_peppol loaded in 0.02s, 0 queries 
+2026-11-27 09:25:34,580 121 DEBUG odoo odoo.modules.loading: Loading module account_qr_code_sepa (64/83) 
+2026-11-27 09:25:34,583 121 DEBUG odoo odoo.modules.loading: Module account_qr_code_sepa loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,583 121 DEBUG odoo odoo.modules.loading: Loading module l10n_es (65/83) 
+2026-11-27 09:25:34,592 121 DEBUG odoo odoo.modules.loading: Module l10n_es loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,592 121 DEBUG odoo odoo.modules.loading: Loading module point_of_sale (66/83) 
+2026-11-27 09:25:34,638 121 DEBUG odoo odoo.modules.loading: Module point_of_sale loaded in 0.05s, 0 queries 
+2026-11-27 09:25:34,638 121 DEBUG odoo odoo.modules.loading: Loading module sale (67/83) 
+2026-11-27 09:25:34,664 121 DEBUG odoo odoo.modules.loading: Module sale loaded in 0.03s, 0 queries 
+2026-11-27 09:25:34,665 121 DEBUG odoo odoo.modules.loading: Loading module spreadsheet_dashboard_stock_account (68/83) 
+2026-11-27 09:25:34,665 121 DEBUG odoo odoo.modules.loading: Module spreadsheet_dashboard_stock_account loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,665 121 DEBUG odoo odoo.modules.loading: Loading module account_peppol_response (69/83) 
+2026-11-27 09:25:34,672 121 DEBUG odoo odoo.modules.loading: Module account_peppol_response loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,672 121 DEBUG odoo odoo.modules.loading: Loading module l10n_es_edi_facturae (70/83) 
+2026-11-27 09:25:34,682 121 DEBUG odoo odoo.modules.loading: Module l10n_es_edi_facturae loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,682 121 DEBUG odoo odoo.modules.loading: Loading module pos_online_payment (71/83) 
+2026-11-27 09:25:34,689 121 DEBUG odoo odoo.modules.loading: Module pos_online_payment loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,689 121 DEBUG odoo odoo.modules.loading: Loading module pos_restaurant (72/83) 
+2026-11-27 09:25:34,696 121 DEBUG odoo odoo.modules.loading: Module pos_restaurant loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,696 121 DEBUG odoo odoo.modules.loading: Loading module sale_edi_ubl (73/83) 
+2026-11-27 09:25:34,700 121 DEBUG odoo odoo.modules.loading: Module sale_edi_ubl loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,700 121 DEBUG odoo odoo.modules.loading: Loading module sale_management (74/83) 
+2026-11-27 09:25:34,708 121 DEBUG odoo odoo.modules.loading: Module sale_management loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,708 121 DEBUG odoo odoo.modules.loading: Loading module sale_sms (75/83) 
+2026-11-27 09:25:34,708 121 DEBUG odoo odoo.modules.loading: Module sale_sms loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,709 121 DEBUG odoo odoo.modules.loading: Loading module sale_stock (76/83) 
+2026-11-27 09:25:34,722 121 DEBUG odoo odoo.modules.loading: Module sale_stock loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,722 121 DEBUG odoo odoo.modules.loading: Loading module spreadsheet_dashboard_sale (77/83) 
+2026-11-27 09:25:34,723 121 DEBUG odoo odoo.modules.loading: Module spreadsheet_dashboard_sale loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,723 121 DEBUG odoo odoo.modules.loading: Loading module pos_sale (78/83) 
+2026-11-27 09:25:34,733 121 DEBUG odoo odoo.modules.loading: Module pos_sale loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,733 121 DEBUG odoo odoo.modules.loading: Loading module pos_self_order (79/83) 
+2026-11-27 09:25:34,749 121 DEBUG odoo odoo.modules.loading: Module pos_self_order loaded in 0.02s, 0 queries 
+2026-11-27 09:25:34,749 121 DEBUG odoo odoo.modules.loading: Loading module sale_pdf_quote_builder (80/83) 
+2026-11-27 09:25:34,758 121 DEBUG odoo odoo.modules.loading: Module sale_pdf_quote_builder loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,758 121 DEBUG odoo odoo.modules.loading: Loading module pos_online_payment_self_order (81/83) 
+2026-11-27 09:25:34,765 121 DEBUG odoo odoo.modules.loading: Module pos_online_payment_self_order loaded in 0.01s, 0 queries 
+2026-11-27 09:25:34,765 121 DEBUG odoo odoo.modules.loading: Loading module pos_self_order_sale (82/83) 
+2026-11-27 09:25:34,767 121 DEBUG odoo odoo.modules.loading: Module pos_self_order_sale loaded in 0.00s, 0 queries 
+2026-11-27 09:25:34,767 121 INFO odoo odoo.modules.loading: Loading module pizzeria_dashboard (83/83) 
+2026-11-27 09:25:34,812 121 DEBUG odoo odoo.registry: Patching res.partner.bank.partner_country_name with translate=True 
+2026-11-27 09:25:34,812 121 DEBUG odoo odoo.registry: Patching res.config.settings.report_footer with translate=True 
+2026-11-27 09:25:34,813 121 DEBUG odoo odoo.registry: Patching res.config.settings.invoice_terms with translate=True 
+2026-11-27 09:25:34,813 121 DEBUG odoo odoo.registry: Patching res.config.settings.invoice_terms_html with translate=True 
+2026-11-27 09:25:34,820 121 DEBUG odoo odoo.registry: Patching base.document.layout.report_header with translate=True 
+2026-11-27 09:25:34,820 121 DEBUG odoo odoo.registry: Patching base.document.layout.report_footer with translate=True 
+2026-11-27 09:25:34,820 121 DEBUG odoo odoo.registry: Patching base.document.layout.company_details with translate=True 
+2026-11-27 09:25:34,823 121 DEBUG odoo odoo.registry: Patching iap.account.description with translate=True 
+2026-11-27 09:25:34,831 121 DEBUG odoo odoo.registry: Patching product.template.uom_name with translate=True 
+2026-11-27 09:25:34,834 121 DEBUG odoo odoo.registry: Patching product.pricelist.item.product_uom_name with translate=True 
+2026-11-27 09:25:34,835 121 DEBUG odoo odoo.registry: Patching product.template.attribute.value.name with translate=True 
+2026-11-27 09:25:34,841 121 DEBUG odoo odoo.registry: Patching account.move.line.account_name with translate=True 
+2026-11-27 09:25:34,846 121 DEBUG odoo odoo.registry: Patching account.report.expression.report_line_name with translate=True 
+2026-11-27 09:25:34,849 121 DEBUG odoo odoo.registry: Patching spreadsheet.dashboard.share.name with translate=True 
+2026-11-27 09:25:34,854 121 DEBUG odoo odoo.registry: Patching stock.replenishment.option.uom with translate=True 
+2026-11-27 09:25:34,924 121 INFO odoo odoo.registry: module pizzeria_dashboard: creating or updating database tables 
+2026-11-27 09:25:34,933 121 DEBUG odoo odoo.schema: Table 'pos_order_line': added column 'pizzeria_order_date' of type timestamp 
+2026-11-27 09:25:35,006 121 DEBUG odoo odoo.schema: Table 'pos_order_line': created index 'pos_order_line__pizzeria_order_date_index' (USING btree ("pizzeria_order_date")) 
+2026-11-27 09:25:35,034 121 INFO odoo odoo.modules.loading: loading pizzeria_dashboard/views/pizzeria_dashboard_views.xml 
+2026-11-27 09:25:35,039 121 DEBUG odoo odoo.registry: Invalidating templates model caches from create /usr/lib/python3/dist-packages/odoo/addons/base/models/ir_ui_view.py:641 
+2026-11-27 09:25:35,059 121 DEBUG odoo odoo.registry: Invalidating templates model caches from create /usr/lib/python3/dist-packages/odoo/addons/base/models/ir_ui_view.py:641 
+2026-11-27 09:25:35,067 121 DEBUG odoo odoo.registry: Invalidating templates model caches from create /usr/lib/python3/dist-packages/odoo/addons/base/models/ir_ui_view.py:641 
+2026-11-27 09:25:35,073 121 DEBUG odoo odoo.registry: Invalidating templates model caches from create /usr/lib/python3/dist-packages/odoo/addons/base/models/ir_ui_view.py:641 
+2026-11-27 09:25:35,078 121 WARNING odoo odoo.tools.view_validation: <string>:6:0:ERROR:RELAXNGV:RELAXNG_ERR_NOELEM: Expecting an element field, got nothing 
+2026-11-27 09:25:35,078 121 WARNING odoo odoo.tools.view_validation: <string>:6:0:ERROR:RELAXNGV:RELAXNG_ERR_INVALIDATTR: Invalid attribute expand for element group 
+2026-11-27 09:25:35,078 121 WARNING odoo odoo.tools.view_validation: <string>:2:0:ERROR:RELAXNGV:RELAXNG_ERR_EXTRACONTENT: Element search has extra content: field 
+2026-11-27 09:25:35,078 121 WARNING odoo odoo.tools.view_validation: Invalid XML:  Get RNG validator and validate RNG file. 
+2026-11-27 09:25:35,081 121 DEBUG odoo odoo.tools.convert: while parsing /mnt/extra-addons/pizzeria_dashboard/views/pizzeria_dashboard_views.xml:44
+Invalid view pizzeria.pos.order.line.search definition in pizzeria_dashboard/views/pizzeria_dashboard_views.xml
+
+View error context:
+'-no context-'
+ 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/tools/convert.py", line 608, in _tag_root
+    f(rec)
+  File "/usr/lib/python3/dist-packages/odoo/tools/convert.py", line 463, in _tag_record
+    record = model._load_records([data], self.mode == 'update')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/orm/models.py", line 5215, in _load_records
+    records = self._load_records_create([data['values'] for data in to_create])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/orm/models.py", line 5122, in _load_records_create
+    records = self.create(vals_list)
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/orm/decorators.py", line 369, in create
+    return method(self, vals_list)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_ui_view.py", line 643, in create
+    result.with_context(ir_ui_view_partial_validation=True)._check_xml()
+  File "/usr/lib/python3/dist-packages/odoo/addons/base/models/ir_ui_view.py", line 512, in _check_xml
+    raise ValidationError(_(
+odoo.exceptions.ValidationError: Invalid view pizzeria.pos.order.line.search definition in pizzeria_dashboard/views/pizzeria_dashboard_views.xml
+2026-11-27 09:25:35,090 121 WARNING odoo odoo.modules.loading: Transient module states were reset 
+2026-11-27 09:25:35,090 121 ERROR odoo odoo.registry: Failed to load registry 
+2026-11-27 09:25:35,090 121 CRITICAL odoo odoo.service.server: Failed to initialize database `odoo`. 
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/odoo/service/server.py", line 1591, in preload_registries
+    registry = Registry.new(dbname, update_module=update_module, install_modules=config['init'], upgrade_modules=config['update'], reinit_modules=config['reinit'])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/tools/func.py", line 88, in locked
+    return func(inst, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/odoo/orm/registry.py", line 189, in new
+    load_modules(
+  File "/usr/lib/python3/dist-packages/odoo/modules/loading.py", line 466, in load_modules
+    load_module_graph(
+  File "/usr/lib/python3/dist-packages/odoo/modules/loading.py", line 219, in load_module_graph
+    load_data(env, idref, 'init', kind='data', package=package)
+  File "/usr/lib/python3/dist-packages/odoo/modules/loading.py", line 61, in load_data
+    convert_file(env, package.name, filename, idref, mode, noupdate=kind == 'demo')
+  File "/usr/lib/python3/dist-packages/odoo/tools/convert.py", line 696, in convert_file
+    convert_xml_import(env, module, fp, idref, mode, noupdate)
+  File "/usr/lib/python3/dist-packages/odoo/tools/convert.py", line 795, in convert_xml_import
+    obj.parse(doc.getroot())
+  File "/usr/lib/python3/dist-packages/odoo/tools/convert.py", line 666, in parse
+    self._tag_root(de)
+  File "/usr/lib/python3/dist-packages/odoo/tools/convert.py", line 619, in _tag_root
+    raise ParseError(msg) from None  # Restart with "--log-handler odoo.tools.convert:DEBUG" for complete traceback
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+odoo.tools.convert.ParseError: while parsing /mnt/extra-addons/pizzeria_dashboard/views/pizzeria_dashboard_views.xml:44
+Invalid view pizzeria.pos.order.line.search definition in pizzeria_dashboard/views/pizzeria_dashboard_views.xml
+
+View error context:
+'-no context-'
+
+2026-11-27 09:25:35,094 121 INFO odoo odoo.service.server: Initiating shutdown 
+2026-11-27 09:25:35,094 121 INFO odoo odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-11-27 09:25:35,095 121 DEBUG odoo odoo.service.server: on_close call <bound method Event.set of <threading.Event at 0x759e9d8199d0: unset>> 
+2026-11-27 09:25:35,095 121 DEBUG odoo odoo.service.server: on_close call <function _kick_all at 0x759e9d9262a0> 
+2026-11-27 09:25:35,095 121 DEBUG odoo odoo.service.server: current thread: <_MainThread(MainThread, started 129324244951168)> 
+2026-11-27 09:25:35,095 121 DEBUG odoo odoo.service.server: process <_MainThread(MainThread, started 129324244951168)> (False) 
+2026-11-27 09:25:35,095 121 INFO odoo odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 1 connections  
+2026-11-27 09:25:35,096 121 DEBUG odoo odoo.service.server: -- 

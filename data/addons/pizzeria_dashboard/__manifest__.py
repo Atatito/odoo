@@ -1,6 +1,6 @@
 {
     "name": "Panel de gestión de pizzería",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.1",
     "category": "Point of Sale",
     "summary": "Panel sencillo para pedidos y análisis de ingredientes vendidos",
     "description": "Añade un panel de gestión al Punto de Venta y análisis de líneas de pedido por producto y semana, reutilizando los pedidos y productos existentes.",

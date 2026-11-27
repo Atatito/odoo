@@ -1,0 +1,31 @@
+# Entrega preparada: Odoo 19 + Panel de pizzería
+
+Este paquete conserva el proyecto y las copias de datos incluidas en el ZIP recibido.
+Se ha corregido el XML de la vista de búsqueda del módulo `pizzeria_dashboard`:
+en Odoo 19, el elemento `<group>` de una vista de búsqueda no admite los atributos
+`string` ni `expand`. También se ha incrementado la versión del módulo.
+
+## Instalación del panel
+
+1. Descomprime este paquete.
+2. Abre un terminal en la carpeta `odoo_dev_dam` (donde está `docker-compose.yml`).
+3. Ejecuta:
+
+   ```bash
+   chmod +x INSTALAR_PANEL_PIZZERIA.sh
+   ./INSTALAR_PANEL_PIZZERIA.sh
+   ```
+
+El script espera a PostgreSQL y ejecuta la instalación (`-i`) o actualización (`-u`)
+según el estado del módulo en la base `odoo`.
+
+## Importante
+
+No se ha marcado el módulo como instalado directamente en SQL: Odoo debe ejecutar
+su propio proceso de instalación para registrar correctamente vistas, menús,
+campos y recursos. En este entorno de preparación no se puede arrancar el Docker
+del equipo del usuario, así que la instalación real se completa al ejecutar el script
+en tu ordenador.
+
+No ejecutes `docker compose down -v` ni borres `data/dataPostgreSQL`.
+Conserva una copia de seguridad antes de realizar cambios.
